@@ -1,0 +1,46 @@
+{
+  "name": "ottto",
+  "version": "0.1.0",
+  "description": "See what to optimize in your coding agents, spend less without losing quality, and check spend, usage and plan limits, from your own Ottto data.",
+  "author": {
+    "name": "Ottto",
+    "url": "https://ottto.net"
+  },
+  "homepage": "https://ottto.net/docs/mcp/",
+  "repository": "https://github.com/ottto-ai/ottto-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ai-cost",
+    "token-usage",
+    "rate-limits",
+    "finops",
+    "observability",
+    "claude-code",
+    "codex",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Ottto",
+    "shortDescription": "Optimize your coding agents",
+    "longDescription": "Ottto shows what is right and what is wrong with your coding agents. Ask what to optimize in your setup or repo, how to spend less without losing quality, what changed when cost went up, and how your plans and limits look. Answers come from your Ottto account.",
+    "developerName": "Ottto",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://ottto.net",
+    "supportURL": "https://ottto.net/docs/support/",
+    "privacyPolicyURL": "https://app.ottto.net/privacy",
+    "termsOfServiceURL": "https://app.ottto.net/terms",
+    "defaultPrompt": [
+      "What can I optimize in my agent work or repo?",
+      "How can I pay less for my agents?",
+      "What caused the rise in cost yesterday?"
+    ],
+    "composerIcon": "./assets/ottto-icon.png",
+    "logo": "./assets/ottto-icon.png"
+  }
+}

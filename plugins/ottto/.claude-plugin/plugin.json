@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ottto",
+  "displayName": "Ottto",
+  "version": "0.1.0",
+  "description": "See what to optimize in your coding agents, spend less without losing quality, and check spend, usage and plan limits, from your own Ottto data. Needs an Ottto account.",
+  "author": {
+    "name": "Ottto",
+    "url": "https://ottto.net"
+  },
+  "homepage": "https://ottto.net/docs/mcp/",
+  "repository": "https://github.com/ottto-ai/ottto-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["ai-cost", "token-usage", "rate-limits", "finops", "observability", "claude-code", "codex", "mcp"],
+  "icon": "./assets/ottto-icon.png",
+  "documentationUrl": "https://ottto.net/docs/mcp/",
+  "supportUrl": "https://ottto.net/docs/support/",
+  "privacyPolicyUrl": "https://app.ottto.net/privacy",
+  "termsOfServiceUrl": "https://app.ottto.net/terms"
+}
