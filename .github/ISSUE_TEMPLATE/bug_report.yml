@@ -1,0 +1,32 @@
+name: Plugin bug
+description: Report a problem with the Ottto plugin in Claude Code or Codex.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Remove account details, credentials, session IDs, transcripts and private logs.
+        For account help, use the [Ottto support guide](https://ottto.net/docs/support/).
+        For a vulnerability, [report it privately](https://github.com/ottto-ai/ottto-plugins/security/advisories/new).
+  - type: dropdown
+    id: host
+    attributes:
+      label: Host
+      options:
+        - Claude Code
+        - Codex
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Host and plugin versions
+      placeholder: "Host version and Ottto plugin version, if you know them"
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Include the shortest steps to reproduce and what you expected to happen.
+    validations:
+      required: true

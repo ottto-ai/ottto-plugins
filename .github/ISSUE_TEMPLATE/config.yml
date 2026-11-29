@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ottto documentation
+    url: https://ottto.net/docs/mcp/
+    about: Read the connection and sign-in guide.
+  - name: Ottto support
+    url: https://ottto.net/docs/support/
+    about: Get help with your account or your data.
+  - name: Report a security vulnerability privately
+    url: https://github.com/ottto-ai/ottto-plugins/security/advisories/new
+    about: Send a private security report to Ottto through GitHub.
