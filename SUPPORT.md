@@ -5,7 +5,7 @@ everyone, so keep account details and anything private out of them.
 
 | You need help with | Go to |
 | --- | --- |
-| Installing the plugin, signing in, or a command that does not work | [Troubleshooting](README.md#troubleshooting) and the [connection guide](https://ottto.net/docs/mcp/) |
+| Installing the plugin, signing in, or a command that does not work | [Troubleshooting](docs/troubleshooting.md) and the [connection guide](https://ottto.net/docs/mcp/) |
 | A reproducible bug or an idea for the plugin | [GitHub issues](https://github.com/ottto-ai/ottto-plugins/issues/new/choose) |
 | The Ottto app for Mac or the `ottto` command-line tool | [ottto-ai/ottto](https://github.com/ottto-ai/ottto) |
 | Your account, billing, organization, or anything private | [support@ottto.net](mailto:support@ottto.net) |

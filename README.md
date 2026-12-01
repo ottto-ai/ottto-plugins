@@ -1,9 +1,9 @@
 # Ottto for your coding agent
 
-Ottto shows what is right and what is wrong with your coding agents. This plugin brings it into Claude Code and Codex (or any other coding agent), so you can ask about it without leaving your session.
+Ottto shows what is right and what is wrong with your coding agents. This plugin brings it into Claude Code and Codex, so you can ask about it without leaving your session. Other agents can connect to Ottto's server directly.
 
-- **What should you optimize:** where your cost goes and which setup problems hold your agents back, such as caching issues, `AGENTS.md` files that are too large or never read, and a lot more.
-- **Spend less without losing quality:** the biggest savings Ottto measured for you, turned into exact changes on this computer that you approve one by one.
+- **What should you optimize:** where your cost goes and which setup problems hold your agents back, such as caching issues and `AGENTS.md` files that are too large.
+- **Find where to spend less:** the biggest savings Ottto measured for you, turned into exact changes on this computer that you approve one by one.
 - **Everyday work:** spend, usage and plan limits across your agents, models, Macs and repositories, and what changed when cost went up.
 
 <p align="center">
@@ -81,7 +81,7 @@ Shortcut commands and how to read costs: [docs/usage.md](docs/usage.md).
 
 ## Privacy
 
-The plugin is instructions for your agent (skills) and the address of Ottto's server; no scripts or background processes. Your agent sends Ottto short usage questions, and the numbers come from your Ottto data. Asking only reads: editing a settings file waits for your OK. Full detail: [docs/privacy.md](docs/privacy.md) and the [privacy policy for AI apps](https://ottto.net/chatgpt-app/privacy).
+The plugin is instructions for your agent (skills) and the address of Ottto's server; no scripts or background processes. Your agent sends Ottto short usage questions. Ottto sends each question to Anthropic or OpenAI (Claude or GPT) to pick the data that answers it; neither trains on it. The numbers come from your Ottto data. Asking only reads: editing a settings file waits for your OK. Full detail: [docs/privacy.md](docs/privacy.md) and the [privacy policy for AI apps](https://ottto.net/chatgpt-app/privacy).
 
 ## Update and remove
 
@@ -100,4 +100,4 @@ Removing the plugin deletes no data in your Ottto account. To cut off access fro
 
 This repository holds the plugin only: manifests and skills, under Apache-2.0. Ottto's local service and command-line tool are open source in [ottto-ai/ottto](https://github.com/ottto-ai/ottto). The hosted Ottto service is not here.
 
-[Docs](https://ottto.net/docs/mcp/) · [Releases](https://github.com/ottto-ai/ottto-plugins/releases) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Support](SUPPORT.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Privacy](https://app.ottto.net/privacy) · [Terms](https://app.ottto.net/terms) · Apache-2.0 [license](LICENSE)
+[Docs](https://ottto.net/docs/mcp/) · [Releases](https://github.com/ottto-ai/ottto-plugins/releases) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Support](SUPPORT.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Privacy](https://ottto.net/chatgpt-app/privacy) · [Terms](https://app.ottto.net/terms) · Apache-2.0 [license](LICENSE)

@@ -13,7 +13,7 @@ Use the user's current request and any arguments passed with this skill. If ther
 
 ## Steps
 
-1. Turn the request into one clear question with an explicit period (for example "this month", "last 7 days", or exact dates). If the user gave no period, use the last 7 days and say so.
+1. Turn the request into one clear question. For spend or usage over time, give an explicit period (for example "this month", "last 7 days", or exact dates); if the user gave none, use the last 7 days and say so. Do not add a period to questions about current plan limits, setup or MCP context.
 2. Call `ask_ottto` with that question.
 3. Answer in a few sentences. Lead with the number the user asked for, then the one or two rows that explain it. Add the Ottto link when the answer has one.
 
@@ -25,7 +25,7 @@ The result has a status (`envelope.status` when structured output is present):
 - `proposal`: Ottto needs something first. For a clarification, show Ottto's choices and wait for the user's answer before you ask again.
 - `refused` or `router_unavailable`: report the reason and stop.
 
-To read more rows of a large answer, call `read_ottto_answer_page` with `page.handle` as `handle` and the next page number as `page`. If the handle no longer works, ask the original question again.
+A large answer comes in pages. Summarize from the first page and the totals, give the Ottto link, and offer the rest. Read more pages only if the user asks for every row, at most two more unless they ask again: call `read_ottto_answer_page` with `page.handle` as `handle` and the next page number as `page`. If the handle no longer works, ask the original question again.
 
 ## Rules for every Ottto answer
 
