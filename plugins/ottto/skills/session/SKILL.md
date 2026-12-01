@@ -1,7 +1,6 @@
 ---
 name: session
 description: "Shows what the current coding session has used so far, from Ottto: tokens, models, requests and its value at API prices. Use when the user asks what this session, conversation, thread or task cost or used, even if they do not mention Ottto."
-allowed-tools: mcp__plugin_ottto_ottto__ask_ottto, mcp__plugin_ottto_ottto__read_ottto_answer_page, mcp__ottto__ask_ottto, mcp__ottto__read_ottto_answer_page, mcp__claude_ai_Ottto__ask_ottto, mcp__claude_ai_Ottto__read_ottto_answer_page
 ---
 
 # This session in Ottto

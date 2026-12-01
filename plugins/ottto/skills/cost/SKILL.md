@@ -2,7 +2,6 @@
 name: cost
 description: "Shows how much the user's AI coding agents (Claude Code, Codex and others) cost or used over a period, by model, app, machine or repository, compared with the period before, from Ottto. Use when the user asks what their agents, models or sessions cost, how much they spent or used, or how spend is trending, even if they do not mention Ottto. Not for cloud hosting bills."
 argument-hint: "[period, e.g. this week] [by model|app|machine]"
-allowed-tools: mcp__plugin_ottto_ottto__ask_ottto, mcp__plugin_ottto_ottto__read_ottto_answer_page, mcp__ottto__ask_ottto, mcp__ottto__read_ottto_answer_page, mcp__claude_ai_Ottto__ask_ottto, mcp__claude_ai_Ottto__read_ottto_answer_page
 ---
 
 # Ottto cost
