@@ -2,7 +2,6 @@
 name: why-expensive
 description: "Explains what drove the user's AI coding agent spend or usage, or a rise in it: models, sessions, token types and what changed, with what to do about each, from Ottto's numbers. Use when the user asks why their agents cost so much, why cost or usage went up, or what used their limits, even if they do not mention Ottto."
 argument-hint: "[period | this session]"
-allowed-tools: mcp__plugin_ottto_ottto__ask_ottto, mcp__plugin_ottto_ottto__read_ottto_answer_page, mcp__ottto__ask_ottto, mcp__ottto__read_ottto_answer_page, mcp__plugin_ottto_ottto__get_ottto_investigation, mcp__ottto__get_ottto_investigation, mcp__claude_ai_Ottto__ask_ottto, mcp__claude_ai_Ottto__read_ottto_answer_page, mcp__claude_ai_Ottto__get_ottto_investigation
 ---
 
 # Why is this expensive

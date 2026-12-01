@@ -20,28 +20,33 @@ Ottto's plugin is not in the official Claude or Codex plugin directories yet. Yo
 <table>
 <tr><td width="1000">
 <details>
-<summary><b>Claude app</b></summary>
+<summary>&nbsp;<b>Claude app</b></summary>
+<br>
 <ol>
-<li>Open <b>Customize &gt; Plugins</b>, select <b>Add &gt; Add marketplace</b> and enter <code>ottto-ai/ottto-plugins</code>.</li>
-<li>Find <b>Ottto</b> and select <b>Add</b>.</li>
-<li>On the plugin's <b>Connectors</b> tab, select <b>Connect</b> and sign in to Ottto. If you already use the Ottto connector, sign in here once more; both can stay.</li>
+<li>Open <b>Customize</b> and select the <b>Plugins</b> tab. Select <b>Add &gt; Add marketplace</b> and enter <code>ottto-ai/ottto-plugins</code>.</li>
+<li>Under <b>Discover</b>, find <b>Ottto</b> and select <b>Add</b>.</li>
+<li>Select <b>Ottto</b> to open its plugin page. On that page's own <b>Connectors</b> tab (not the Connectors tab at the top of Customize), select <b>Connect</b>, sign in to Ottto and select <b>Allow</b>.</li>
 </ol>
-Works in Chat and Claude Code, on every computer signed in to your Claude account. Plugins need a paid Claude plan.
+Works in Chat and Claude Code, on every computer signed in to your Claude account. Plugins need a paid Claude plan. If you already use the Ottto connector, connect here once more; both can stay.
+<br><br>
 </details>
 </td></tr>
 <tr><td width="1000">
 <details>
-<summary><b>ChatGPT app (Codex)</b></summary>
+<summary>&nbsp;<b>ChatGPT app (Codex)</b></summary>
+<br>
 <ol>
 <li>Open <b>Plugins</b>, select <b>Add &gt; Add a marketplace</b> and enter <code>ottto-ai/ottto-plugins</code>.</li>
 <li>On the <b>Personal</b> tab, find <b>Ottto</b> and add it.</li>
 <li>Sign in to Ottto when asked.</li>
 </ol>
+<br>
 </details>
 </td></tr>
 <tr><td width="1000">
 <details>
-<summary><b>Command line (Claude Code CLI, Codex CLI)</b></summary>
+<summary>&nbsp;<b>Command line (Claude Code CLI, Codex CLI)</b></summary>
+<br>
 <p>Three commands each: <a href="docs/install.md">docs/install.md</a>.</p>
 </details>
 </td></tr>
@@ -63,7 +68,8 @@ Just ask any question about your agents and sessions, in plain words. You don't 
 <table>
 <tr><td width="1000">
 <details>
-<summary><b>More things you can ask</b></summary>
+<summary>&nbsp;<b>More things you can ask</b></summary>
+<br>
 <ul>
 <li><i>"Which models cost me the most this month, and how does that compare with last month?"</i></li>
 <li><i>"What were my five most expensive sessions last week?"</i></li>

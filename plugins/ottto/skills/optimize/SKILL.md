@@ -2,7 +2,6 @@
 name: optimize
 description: "Finds what to optimize in the user's coding agents and repo and proposes exact changes on this computer, based on savings and setup problems Ottto measured (caching, context and MCP overhead, AGENTS.md or CLAUDE.md files that are too large or never read, models and effort). Changes nothing without the user's approval. Use when the user asks how to pay less, spend fewer tokens, save quota, or what to improve in their agent setup, even if they do not mention Ottto."
 argument-hint: "[focus: context | MCP | models]"
-allowed-tools: mcp__plugin_ottto_ottto__ask_ottto, mcp__plugin_ottto_ottto__read_ottto_answer_page, mcp__ottto__ask_ottto, mcp__ottto__read_ottto_answer_page, mcp__claude_ai_Ottto__ask_ottto, mcp__claude_ai_Ottto__read_ottto_answer_page
 ---
 
 # Optimize with Ottto

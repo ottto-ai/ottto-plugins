@@ -2,7 +2,6 @@
 name: ask
 description: "Answers questions about the user's own AI coding agents and their sessions from Ottto's measured data: cost and spend, tokens and usage, plans, subscriptions and rate limits, models, machines and repositories, caching, context and MCP overhead, agent setup, what changed, and what to optimize. Use whenever the user asks anything about their coding agents, sessions or AI spend, even if they do not mention Ottto, instead of guessing or estimating from local files."
 argument-hint: "[question]"
-allowed-tools: mcp__plugin_ottto_ottto__ask_ottto, mcp__plugin_ottto_ottto__read_ottto_answer_page, mcp__ottto__ask_ottto, mcp__ottto__read_ottto_answer_page, mcp__claude_ai_Ottto__ask_ottto, mcp__claude_ai_Ottto__read_ottto_answer_page
 ---
 
 # Ask Ottto

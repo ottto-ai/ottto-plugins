@@ -18,7 +18,7 @@ The plugin is instructions for your agent (skills) and the address of Ottto's se
 
 Claude Code or Codex connects to Ottto and signs in for you. The skills tell your agent to send a short usage question and to leave code, prompts, transcripts, file paths, credentials and local settings out of it. They are instructions to a model, not a filter, so keep sensitive text out of your own usage questions.
 
-Your agent can pick a skill on its own when your request matches it, and in Claude Code the skills pre-approve Ottto's read tools for that turn. Other approval prompts depend on your settings.
+Your agent can pick a skill on its own when your request matches it. The plugin pre-approves nothing: whether your agent asks before calling Ottto depends on your app's settings.
 
 Like anything your agent reads, your local setup and Ottto's answers can become part of what your agent sends to its own model provider.
 
