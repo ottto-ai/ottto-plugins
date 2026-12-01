@@ -18,7 +18,7 @@ Look up the session the user is in right now.
 1. Call `ask_ottto` with exactly: "Ottto session <id> (Claude Code)" in Claude Code, or "Ottto session <id> (Codex thread)" in Codex. Use the raw ID and add no other words.
 2. If Ottto does not know the session yet, say so. Ottto reads sessions through the Ottto app for Mac. A running session can take a few minutes to show up, and a session on a computer without the app never does. Do not estimate the cost yourself.
 3. Reply with what Ottto returned and the Ottto link to the session. A session's cost is its value at API prices. On a subscription that is not what the user paid for it; say so in one short line.
-4. If the value looks high, mention that the `why-expensive` skill of this plugin explains what drives spend. Do not run it unless asked.
+4. If the value looks high, offer to find out what drove it with the `ask` skill of this plugin. Do not run it unless asked.
 
 ## Rules for every Ottto answer
 

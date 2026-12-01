@@ -8,11 +8,9 @@ You never need these, but they are quicker for common questions. In Codex, start
 
 | Shortcut | What you get |
 | --- | --- |
-| `/ottto:cost [period]` | Your spend for a period, by model, app or machine, compared with the period before |
-| `/ottto:why-expensive [period]` | What drives your spend, and what you can do about each part |
 | `/ottto:optimize [focus]` | Savings Ottto measured for you, as exact changes on this computer that you approve one by one |
 | `/ottto:session` | What the session you are in has used so far |
-| `/ottto:ask [question]` | Anything else about your usage |
+| `/ottto:ask [question]` | Any question about your spend, usage, plans and sessions, including why cost went up |
 | `/ottto:setup` | Sign in, and check that Ottto has data from this computer |
 
 ## How to read costs

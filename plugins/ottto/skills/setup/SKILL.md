@@ -23,7 +23,7 @@ If the Ottto tools are missing altogether, check that the plugin is enabled and 
 
 Call `ask_ottto` with "How much did I spend on AI coding agents in the last 7 days?".
 
-- A number: setup is done. Tell the user which skills this plugin adds: `cost`, `session`, `why-expensive`, `optimize` and `ask`.
+- A number: setup is done. Tell the user they can now ask about their agents, sessions and plans in plain words, and that the shortcuts are `ask`, `optimize`, `session` and `setup`.
 - Sign-in needed: repeat step 1.
 - Empty or partial: ask Ottto "Which of my AI coding apps are reporting data to Ottto?" and go to step 3 if this computer's apps are not among them.
 
