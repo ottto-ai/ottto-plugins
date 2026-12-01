@@ -81,7 +81,7 @@ Shortcut commands and how to read costs: [docs/usage.md](docs/usage.md).
 
 ## Privacy
 
-The plugin is instructions for your agent (skills) and the address of Ottto's server; no scripts or background processes. Your agent sends Ottto short usage questions, and the numbers come from your Ottto data. Asking only reads: editing a settings file or starting a deeper investigation waits for your OK. Full detail: [docs/privacy.md](docs/privacy.md) and the [privacy policy](https://app.ottto.net/privacy).
+The plugin is instructions for your agent (skills) and the address of Ottto's server; no scripts or background processes. Your agent sends Ottto short usage questions, and the numbers come from your Ottto data. Asking only reads: editing a settings file waits for your OK. Full detail: [docs/privacy.md](docs/privacy.md) and the [privacy policy for AI apps](https://ottto.net/chatgpt-app/privacy).
 
 ## Update and remove
 

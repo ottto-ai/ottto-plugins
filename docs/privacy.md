@@ -8,8 +8,8 @@ The plugin is instructions for your agent (skills) and the address of Ottto's se
 
 | What | Goes to | When | Your control |
 | --- | --- | --- | --- |
-| Your usage question, and IDs Ottto needs to answer it (the current session or thread for `/ottto:session`, an answer page or an investigation) | Ottto | Each time your agent calls Ottto | Ask or don't ask; remove the plugin or disconnect it |
-| The question with limited account context: your calendar settings, your apps, and the names of your models and computers with usage in the last 92 days. For plan or limit questions also your subscriptions: their names as Ottto shows them, which can include account emails, their prices, and current limit readings | Anthropic (a Claude model), so Ottto can work out which of your data answers it | Each question | Disconnect |
+| Your usage question, and IDs Ottto needs to answer it (the current session or thread for `/ottto:session`, or an answer page) | Ottto | Each time your agent calls Ottto | Ask or don't ask; remove the plugin or disconnect it |
+| The question with limited account context: your calendar settings, your apps, and the names of your models and computers with usage in the last 92 days. For plan or limit questions also your subscriptions: their names as Ottto shows them, which can include account emails, their prices, and current limit readings | Anthropic or OpenAI (a Claude or GPT model, through its API under Ottto's own account), so Ottto can work out which of your data answers it. Neither uses it to train its models | Each question | Disconnect |
 | The answer | Your coding agent, and from there its own model provider | Each answer | Your agent's settings |
 | Your local agent setup, read by `/ottto:optimize` and `/ottto:setup` | Stays with your agent; the skills tell it not to send this to Ottto | When you run those commands | Don't run them |
 | Usage from your Macs | Ottto, through the Ottto app for Mac | Only after you connect a Mac | See [the Ottto app's privacy notes](https://github.com/ottto-ai/ottto/blob/main/docs/privacy.md) |
@@ -24,14 +24,11 @@ Like anything your agent reads, your local setup and Ottto's answers can become 
 
 ## How Ottto answers
 
-A Claude model reads your question to pick which of your data answers it. The numbers and rows in an answer come from your Ottto data, not from that model. The model writes only short text around them: how it understood the question, a clarifying question with choices, and the wording of an investigation it proposes.
+An AI model reads your question to pick which of your data answers it: Claude, Anthropic's model, or GPT, OpenAI's model, when Claude is unavailable or Ottto uses GPT for questions. The numbers and rows in an answer come from your Ottto data, not from that model. The model writes only short text around them: how it understood the question, and a clarifying question with choices.
 
 ## What needs your OK
 
-Asking only reads. Two things go further, and both wait for you:
-
-- To apply a saving, your agent may suggest editing a settings file on this computer. It shows you each edit first and makes it only if you approve.
-- Ottto may suggest a deeper investigation of your costs. It runs in Ottto's cloud, can take several minutes, counts toward your organization's investigation limits and saves a report in Ottto. It needs organization admin permission, and it starts only after you say yes in your session and then confirm it, in your agent's form or in Ottto.
+Asking only reads. To apply a saving, your agent may suggest editing a settings file on this computer. It shows you each edit first and makes it only if you approve.
 
 ## Sign-in and disconnecting
 

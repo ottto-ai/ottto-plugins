@@ -26,14 +26,14 @@
     "shortDescription": "Optimize your coding agents",
     "longDescription": "Ottto shows what is right and what is wrong with your coding agents. Ask what to optimize in your setup or repo, how to spend less without losing quality, what changed when cost went up, and how your plans and limits look. Answers come from your Ottto account.",
     "developerName": "Ottto",
-    "category": "Productivity",
+    "category": "Developer Tools",
     "capabilities": [
       "Read",
       "Write"
     ],
     "websiteURL": "https://ottto.net",
     "supportURL": "https://ottto.net/docs/support/",
-    "privacyPolicyURL": "https://app.ottto.net/privacy",
+    "privacyPolicyURL": "https://ottto.net/chatgpt-app/privacy",
     "termsOfServiceURL": "https://app.ottto.net/terms",
     "defaultPrompt": [
       "What can I optimize in my agent work or repo?",

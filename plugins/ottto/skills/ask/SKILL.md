@@ -22,7 +22,7 @@ Use the user's current request and any arguments passed with this skill. If ther
 The result has a status (`envelope.status` when structured output is present):
 
 - `answered`: a JSON header plus rows per view. Check each view's own status, coverage and notes before you report it; a view can be partial, stale or unavailable inside an answered result.
-- `proposal`: Ottto needs something first. For a clarification, show Ottto's choices and wait for the user's answer before you ask again. For an Advisor investigation proposal, explain that it needs the user's confirmation and follow the investigation rules in the `why-expensive` skill of this plugin if they want it.
+- `proposal`: Ottto needs something first. For a clarification, show Ottto's choices and wait for the user's answer before you ask again.
 - `refused` or `router_unavailable`: report the reason and stop.
 
 To read more rows of a large answer, call `read_ottto_answer_page` with `page.handle` as `handle` and the next page number as `page`. If the handle no longer works, ask the original question again.
