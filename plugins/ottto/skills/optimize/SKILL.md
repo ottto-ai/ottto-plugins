@@ -14,15 +14,16 @@ Match Ottto's measured opportunities to the relevant settings on this computer, 
 2. Ask a follow-up only when an opportunity calls for it, one call each:
    - session start size: "Over the last 30 days, show the typical first-request size and recorded startup parts for Claude Code and Codex."
    - MCP servers: "Show my current MCP tool-definition token footprint by server."
-3. For each opportunity, look at the matching local setup. Read only; change nothing yet.
+3. Give the user Ottto's opportunities first, biggest measured saving first, with Ottto's numbers and links. Then ask whether to check this computer's setup for them. Continue only if they say yes.
+4. For each opportunity, look at the matching local setup. Read only; change nothing yet.
    - Stay inside the current project and the settings of the coding agent you are running in. Ottto's data can describe another machine; if an opportunity names one, say it may not apply here.
    - Extract only what you need: MCP server names, the size of instruction files (`CLAUDE.md`, `AGENTS.md`), the names of installed skills and plugins, and the default model and effort. Use commands that print only those fields (for example the key names of a JSON file, or a file's byte count), not whole configuration files, which can hold headers, tokens or paths.
    - Do not run commands that connect to MCP servers. Do not read credential, token or sign-in files, and do not print environment variables that may hold secrets.
-4. Present a short plan, biggest measured saving first. Each item has:
+5. Present a short plan, biggest measured saving first. Each item has:
    - what Ottto measured (its number and period);
    - the exact local change (file and line, or the command);
    - what the user loses by making it.
-5. Ask which items to apply. Apply only the ones the user approves, one at a time, and show each change.
+6. Ask which items to apply. Apply only the ones the user approves, one at a time, and show each change.
 
 ## Rules for changes
 
