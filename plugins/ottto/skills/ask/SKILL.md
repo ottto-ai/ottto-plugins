@@ -12,7 +12,7 @@ Use the user's current request and any arguments passed with this skill. If ther
 
 ## Steps
 
-1. Turn the request into one clear question with an explicit period (for example "this month", "last 7 days", or exact dates). If the user gave no period, use the last 7 days and say so.
+1. Turn the request into one clear question. For spend or usage over time, give an explicit period (for example "this month", "last 7 days", or exact dates); if the user gave none, use the last 7 days and say so. Do not add a period to questions about current plan limits, setup or MCP context.
    - "This account" or "my plan" in Claude or ChatGPT means the subscription the user is signed in with. Ottto tracks the user's subscriptions, so ask about it. If Ottto returns several subscriptions and you cannot tell which one the user is in, show them all and say which one you think it is, if any.
    - For a question about this session or thread, follow the `session` skill of this plugin.
 2. Call `ask_ottto` with that question.
@@ -30,19 +30,10 @@ When the user asks why spend or usage is high or went up, find the cause in Ottt
 The result has a status (`envelope.status` when structured output is present):
 
 - `answered`: a JSON header plus rows per view. Check each view's own status, coverage and notes before you report it; a view can be partial, stale or unavailable inside an answered result.
-- `proposal`: Ottto needs something first. For a clarification, show Ottto's choices and wait for the user's answer before you ask again. For a deeper investigation, follow the rules below.
+- `proposal`: Ottto needs something first. For a clarification, show Ottto's choices and wait for the user's answer before you ask again.
 - `refused` or `router_unavailable`: report the reason and stop. If the reason is a rate limit, wait the time Ottto gives before you ask again.
 
-To read more rows of a large answer, call `read_ottto_answer_page` with `page.handle` as `handle` and the next page number as `page`. If the handle no longer works, ask the original question again.
-
-## Deeper investigation
-
-An answer may include an investigation with status `proposed`. An investigation is a deeper analysis that runs in Ottto's cloud, can take several minutes, and counts toward the organization's investigation limits.
-
-- Show the user the proposed question, dates and the limit Ottto states for the run, and ask whether to start it.
-- Only if the user says yes, call `start_ottto_investigation` with the `proposal_id` and nothing else.
-- Ottto asks the user to confirm on its side. Let the user answer the confirmation form if one appears. If the tool returns state `confirmation_required`, give the user `confirmation.confirm_url` and ask them to open it and confirm in Ottto. Never confirm for them. Starting an investigation needs an organization admin; if Ottto says the user may not start one, say so.
-- After they confirm, read the run with `get_ottto_investigation`: by its `investigation_ref` when you have one, otherwise list the recent runs and pick the one with the same question and dates. Check at most once a minute while it is queued or running. Share the report links when it completes.
+A large answer comes in pages. Summarize from the first page and the totals, give the Ottto link, and offer the rest. Read more pages only if the user asks for every row, at most two more unless they ask again: call `read_ottto_answer_page` with `page.handle` as `handle` and the next page number as `page`. If the handle no longer works, ask the original question again.
 
 ## Rules for every Ottto answer
 

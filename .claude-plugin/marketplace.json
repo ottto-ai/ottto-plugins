@@ -1,7 +1,7 @@
 {
   "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "ottto",
-  "description": "The Ottto plugin for Claude Code, Codex and other coding agents: what to optimize, how to spend less, and your usage and limits, in your session.",
+  "description": "The Ottto plugin for Claude Code and Codex: what to optimize, how to spend less, and your usage and limits, in your session.",
   "owner": {
     "name": "Ottto",
     "url": "https://ottto.net"
@@ -11,7 +11,7 @@
       "name": "ottto",
       "displayName": "Ottto",
       "source": "./plugins/ottto",
-      "description": "See what to optimize in your coding agents, spend less without losing quality, and check spend, usage and plan limits, from your own Ottto data.",
+      "description": "See what to optimize in your coding agents, find where to spend less, and check spend, usage and plan limits, from your own Ottto data.",
       "category": "monitoring",
       "tags": [
         "cost",

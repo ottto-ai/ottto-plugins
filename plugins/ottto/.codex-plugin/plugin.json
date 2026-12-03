@@ -1,7 +1,7 @@
 {
   "name": "ottto",
-  "version": "0.1.0",
-  "description": "See what to optimize in your coding agents, spend less without losing quality, and check spend, usage and plan limits, from your own Ottto data.",
+  "version": "0.1.1",
+  "description": "See what to optimize in your coding agents, find where to spend less, and check spend, usage and plan limits, from your own Ottto data.",
   "author": {
     "name": "Ottto",
     "url": "https://ottto.net"
@@ -23,17 +23,17 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Ottto",
-    "shortDescription": "Optimize your coding agents",
-    "longDescription": "Ottto shows what is right and what is wrong with your coding agents. Ask what to optimize in your setup or repo, how to spend less without losing quality, what changed when cost went up, and how your plans and limits look. Answers come from your Ottto account.",
+    "shortDescription": "AI agent spend, usage, savings",
+    "longDescription": "Ottto shows what your AI coding agents cost, how to spend less, and how you use them day to day. Connect Ottto to ask about your own data from Claude Code, Codex and the other apps Ottto supports.\n\nAsk in your own words: \"how much did I spend this month by app?\", \"how much of my Claude plan limits have I used?\", \"what can I optimize in my agent setup?\" or \"which MCP servers take up the most context?\". Ottto answers with the same data its web app shows you, with links to the details.\n\nSavings and optimizations: Ottto points to what drives your cost and context, such as long sessions, costly models and heavy MCP servers, and suggests what to change, with the measured saving where it has one.\n\nWho it's for: developers and teams who use AI coding agents and want to understand their spend, limits and habits.\n\nLimitations: you need an Ottto account with at least one connected app. The connector reads only data Ottto already holds. It doesn't read your chat history or files, and it can't change or delete your data or settings. Missing data is labeled, never shown as zero.",
     "developerName": "Ottto",
-    "category": "Productivity",
+    "category": "Developer Tools",
     "capabilities": [
       "Read",
       "Write"
     ],
     "websiteURL": "https://ottto.net",
     "supportURL": "https://ottto.net/docs/support/",
-    "privacyPolicyURL": "https://app.ottto.net/privacy",
+    "privacyPolicyURL": "https://ottto.net/chatgpt-app/privacy",
     "termsOfServiceURL": "https://app.ottto.net/terms",
     "defaultPrompt": [
       "What can I optimize in my agent work or repo?",
