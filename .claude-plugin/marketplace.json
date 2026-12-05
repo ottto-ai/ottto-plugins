@@ -19,6 +19,19 @@
         "finops",
         "observability"
       ]
+    },
+    {
+      "name": "ottto-session-advice",
+      "displayName": "Ottto for Claude Code",
+      "source": "./plugins/ottto-session-advice",
+      "description": "A panel and a band in Claude Code that say when to compact this session, and Ottto's tips for it. Claude Code only; installs the Ottto plugin with it.",
+      "category": "monitoring",
+      "tags": [
+        "compaction",
+        "context",
+        "prompt-caching",
+        "cost"
+      ]
     }
   ]
 }
