@@ -2,7 +2,7 @@
 
 This page describes what the Ottto plugin for Claude Code and Codex does with your data. The [Ottto privacy policy](https://app.ottto.net/privacy) and its [supplement for AI apps](https://ottto.net/chatgpt-app/privacy) cover the Ottto service itself, including retention.
 
-The plugin is instructions for your agent (skills) and the address of Ottto's server (`https://mcp.ottto.net/mcp`). It has no scripts, hooks, binaries or background processes: everything it does, your coding agent does by following these instructions. You can read every file in [`plugins/ottto`](../plugins/ottto).
+The `ottto` plugin is instructions for your agent (skills) and the address of Ottto's server (`https://mcp.ottto.net/mcp`). It has no scripts, hooks, binaries or background processes: everything it does, your coding agent does by following these instructions. You can read every file in [`plugins/ottto`](../plugins/ottto).
 
 ## What goes where
 
@@ -33,3 +33,16 @@ Asking only reads. To apply a saving, your agent may suggest editing a settings 
 ## Sign-in and disconnecting
 
 You sign in to Ottto in your browser. Claude Code or Codex stores the resulting token, not the plugin. Removing the plugin deletes no data in your Ottto account. To cut off access from Ottto's side, open [Ottto](https://app.ottto.net), go to **Settings > Connected apps** and select **Disconnect**.
+
+## Ottto for Claude Code
+
+The optional `ottto-session-advice` plugin (Ottto for Claude Code) is different: it is code that Claude Code runs in each session, a hooks module you can read in [`plugins/ottto-session-advice`](../plugins/ottto-session-advice). It works only in Claude Code and uses the `ottto` plugin's sign-in.
+
+| What | Goes to | When | Your control |
+| --- | --- | --- | --- |
+| This session's ID and the app name (`claude_code`) | Ottto, to read the advice for this session | When a session starts, every 15 minutes, when you open the panel and after a compaction | Remove the plugin, or disconnect the `ottto` plugin |
+| Your recommended auto-compact limit and its saving, how your usage is billed, this session's cost and compactions, and the open tips that apply | This computer, shown in the panel | Each read | Same |
+| This session's token counts and compactions, your auto-compact limit, the size of `MEMORY.md`, and whether a worktree lacks the main checkout's `CLAUDE.local.md` | Read on this computer, not sent anywhere | Each session | Remove the plugin |
+| The tips you hid and the "Compact for me while I'm away" setting | Kept on this computer, in Claude Code's plugin storage | When you change them | Undo in the panel, or remove the plugin |
+
+The panel records nothing in your Ottto account. It changes your settings or files only when you click a button, and each change of a file has an Undo. "Compact for me while I'm away" is off until you turn it on. Full list: [the panel's README](../plugins/ottto-session-advice/README.md).
