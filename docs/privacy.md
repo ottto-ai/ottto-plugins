@@ -9,7 +9,7 @@ The plugin is instructions for your agent (skills) and the address of Ottto's se
 | What | Goes to | When | Your control |
 | --- | --- | --- | --- |
 | Your usage question, and IDs Ottto needs to answer it (the current session or thread for `/ottto:session`, or an answer page) | Ottto | Each time your agent calls Ottto | Ask or don't ask; remove the plugin or disconnect it |
-| The question with limited account context: your calendar settings, your apps, and the names of your recent models and computers. For plan or limit questions also your subscriptions: their names as Ottto shows them, which can include account emails, their prices, and current limit readings | Anthropic (Claude) or OpenAI (GPT), so Ottto can work out which of your data answers it. Neither trains its models on it | Each question | Disconnect |
+| The question with limited account context: your calendar settings and your apps. For plan or limit questions also your subscriptions: their names as Ottto shows them, which can include account emails, their prices, and current limit readings | Anthropic (Claude) or OpenAI (GPT), so Ottto can work out which of your data answers it. Neither trains its models on it | Each question | Disconnect |
 | The answer | Your coding agent, and from there its own model provider | Each answer | Your agent's settings |
 | Your local agent setup, read by `/ottto:optimize` and `/ottto:setup` | Not sent to Ottto (the skills tell your agent not to); your agent's own model provider can see it | When you run those commands | Don't run them |
 | Usage from your Macs | Ottto, through the Ottto app for Mac | Only after you connect a Mac | See [the Ottto app's privacy notes](https://github.com/ottto-ai/ottto/blob/main/docs/privacy.md) |
