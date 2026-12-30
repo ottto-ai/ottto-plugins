@@ -54,6 +54,8 @@ Works in Chat and Claude Code, on every computer signed in to your Claude accoun
 
 Ottto answers from the data in your Ottto account. If you haven't yet, [download Ottto for Mac](https://install.ottto.net/ottto-local-platform/releases/stable/latest/Ottto-macos-arm64.dmg) (Apple silicon, macOS 14 or later) to send your Claude Code and Codex usage; accounts and cloud bills you connect in [Ottto](https://app.ottto.net) count too.
 
+Using Claude Code? The optional **Ottto for Claude Code** plugin (`ottto-session-advice`) adds a panel that says when to compact your session and shows Ottto's tips for it. Add it from the same marketplace; it is code that runs in Claude Code, described in [its README](plugins/ottto-session-advice/README.md).
+
 Using another AI app or agent? Ottto's server works with any app that can connect a remote MCP server: [connect Ottto directly](https://ottto.net/docs/mcp/).
 
 ## What you can ask
@@ -91,7 +93,7 @@ Prefer shortcuts? There are a few commands too, and notes on reading costs: [doc
 
 ## Privacy
 
-The plugin is instructions for your agent (skills) and the address of Ottto's server; no scripts or background processes. Your agent sends Ottto short usage questions. Ottto sends each question to Anthropic or OpenAI (Claude or GPT) to pick the data that answers it; neither trains on it. The numbers come from your Ottto data. Asking only reads: editing a settings file waits for your OK. Full detail: [docs/privacy.md](docs/privacy.md) and the [privacy policy for AI apps](https://ottto.net/chatgpt-app/privacy).
+The `ottto` plugin is instructions for your agent (skills) and the address of Ottto's server; no scripts or background processes. The optional `ottto-session-advice` plugin is code that runs in Claude Code and sends Ottto only the session's ID. Your agent sends Ottto short usage questions. Ottto sends each question to Anthropic or OpenAI (Claude or GPT) to pick the data that answers it; neither trains on it. The numbers come from your Ottto data. Asking only reads: editing a settings file waits for your OK. Full detail: [docs/privacy.md](docs/privacy.md) and the [privacy policy for AI apps](https://ottto.net/chatgpt-app/privacy).
 
 ## Update and remove
 

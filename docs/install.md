@@ -10,6 +10,12 @@ claude plugin install ottto@ottto
 claude mcp login plugin:ottto:ottto
 ```
 
+For the optional panel (Claude Code only):
+
+```bash
+claude plugin install ottto-session-advice@ottto
+```
+
 ## Codex CLI
 
 ```bash

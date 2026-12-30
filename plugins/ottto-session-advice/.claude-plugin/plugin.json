@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ottto-session-advice",
+  "displayName": "Ottto for Claude Code",
+  "version": "0.1.0",
+  "description": "A panel and a band in Claude Code that say when to compact this session, and Ottto's tips for it. Needs the Ottto plugin and an Ottto account for tips.",
+  "author": {
+    "name": "Ottto",
+    "url": "https://ottto.net"
+  },
+  "homepage": "https://ottto.net/docs/mcp/",
+  "repository": "https://github.com/ottto-ai/ottto-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "claude-code",
+    "compaction",
+    "context",
+    "prompt-caching",
+    "ai-cost"
+  ],
+  "icon": "./assets/ottto-icon.png",
+  "types": "./types/index.d.ts",
+  "dependencies": [
+    "ottto"
+  ]
+}
